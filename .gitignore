@@ -1,0 +1,28 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# CIFAR-10 download
+data/cifar-10-batches-py/
+data/cifar-10-python.tar.gz
+
+# Trained weights (large)
+checkpoints/*.pt
+checkpoints/*.pth
+models/*.onnx
+models/*.pt
+
+# Generated artifacts
+results/*.png
+results/*.json
+results/*.txt
+results/*.csv
+results/*.npy
+
+.DS_Store
+Thumbs.db
